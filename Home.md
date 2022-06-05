@@ -1,1 +1,1 @@
-Welcome to the Eine erfolgreiche Website wiki!
+Welcome to the A successful Website wiki!
